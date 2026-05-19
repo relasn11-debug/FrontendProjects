@@ -1,0 +1,170 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+.navbar  {
+    list-style-type: none;
+    background-color: rgb(90, 65, 32);
+    display: flex;
+    gap: 50px;
+    justify-content: space-between;
+    padding: 40px 50px;
+    align-items: center;
+    
+   
+}
+
+.navbar ul{
+    display: flex;
+    list-style-type: none;
+}
+.navbar a {
+    color: white;
+    text-decoration: none;
+    padding: 15px;
+    display: block;
+    text-align: center;
+}
+
+.navbar a:hover {
+    background-color: #46230f;
+}
+
+
+.hero{
+    background-image: url(coff.jpg);
+    min-height: 80vh ;
+    background-size:cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 0px;
+}
+.hero-content {
+    text-align: center;
+    padding: 15px;
+}
+.hero-content h2 {
+    font-size: 60px;
+    margin-bottom: 15px;
+    color: #664110ec;
+   
+}
+.coffee-icon{
+    display: flex;
+    flex-direction: column;
+    color: #2b1406;
+    font-size: larger;
+    
+}
+.hero-content h1 {
+    font-size: 50px;
+    margin-bottom: 35px;
+    color: #422908dc;
+}
+.shop-button {
+    font-size: larger;
+    padding: 15px;
+    color: rgb(197, 183, 136);
+    background-color: rgb(94, 61, 18);
+    border-radius: 5px;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+.shop-button:hover{
+    background-color: #46230f;
+}
+.hero-content span {
+    color: rgb(182, 167, 134);
+}
+i{ 
+    width: 15px;
+    height: 15px;
+    color: #000;
+}
+.section-two{
+    background-color: #53442d;
+    margin-top: -18px;
+  
+}
+.cards-section{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 20px 50px 50px;
+  
+}
+.menu-title{
+    display: flex;
+    gap:30px;
+    
+}
+.mission-title{
+    font-size: 44px;
+
+}
+.cards{
+    border-radius: 5px;
+    background-color: #46230f;
+    color: #8b6f4e;
+    height: 300px;
+    width: 260px;
+    padding: 20px;
+    display: flex;
+   align-content: flex-start;
+   flex-direction: column;
+
+}
+.head-section{
+    color: #2b1406;
+    display: flex;
+    align-content: center;
+    align-items: center;
+    justify-content: space-around;
+    font-size: 24px;
+    width: 100%;
+    height: 70px;
+    margin-top: 15px;
+}
+.cards h1{
+    min-height: 70px;
+}
+.cards p{
+    min-height: 40px;
+    color: rgba(230, 205, 170, 0.986);
+}
+.card-bottom{
+    color: rgb(55, 82, 64);
+    font-size: larger;
+   font-weight: 400;
+    display: flex;
+    justify-content: space-between;
+   margin-top: auto;
+    align-items: center;
+   
+    
+}
+.add-button {
+    background-color: #53442d;
+    color: #6e685f;
+    padding: 15px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+.add-button:hover{
+    background-color: #162216;
+    transform: scale(1.05);
+}
+.icon{
+    display: flex;
+    align-items: center;
+    padding-left: 70px;
+    margin-bottom: 30px;
+   
+    
+}
