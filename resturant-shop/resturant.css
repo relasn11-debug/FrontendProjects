@@ -1,0 +1,145 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+.navbar{
+    background-color: rgba(37, 34, 34, 0.945);
+    color: aliceblue;
+    display: flex;
+    justify-content: space-between;
+font-family: Arial, Helvetica, sans-serif;
+align-items: center;
+padding: 20px 70px;
+position: fixed;
+width: 100%;
+}
+.navbar-links{
+    display: flex;
+    gap: 19px;
+   
+
+}
+.navbar-links a{
+    color: aliceblue;
+    text-decoration: none;
+    padding: 19px;
+}
+.hero-section{
+    display: flex;
+    justify-content: flex-start;
+    background-image: url(hero.jpg);
+    background-repeat: no-repeat;
+    background-position:top ;
+    background-size:cover ;
+    align-items: flex-start;
+    flex-direction: column;
+    height: 100dvh;
+    color: #ffffff;
+    padding: 300px 90px;
+
+}
+.hero-section{
+    font-size: larger;
+    font-weight: 900;
+    line-height: 40px;
+}
+.navbar-links a:hover{
+    background-color: rgb(128, 118, 118);
+     transition: 0.5s ease;
+}
+.floating-btn{
+    position: fixed;
+   bottom: 40px;
+   left: 40px;
+   padding: 20px;
+   background-color: rgb(88, 84, 88);
+   color: rgb(251, 252, 252);
+   border: 1px solid rgb(145, 139, 134);
+   border-radius: 60px;
+   font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+   cursor: pointer;
+
+}
+.floating-btn:hover{
+    background-color: rgb(112, 84, 46);
+    transform:scale(1.05) ;
+    transition: 0.3s ease;
+}
+.hero-section p{
+    padding-left: 50px;
+    padding-top: 5px;
+    
+}
+.menu-title{
+    display: flex;
+    justify-self: center;
+    align-items: center;
+    padding: 40px;
+    color:rgba(11, 11, 12, 0.815) ;
+
+}
+.menu-title::before,
+.menu-title::after{
+    content: "";
+    width: 80px;
+    height: 2px;
+    background-color: rgb(8, 8, 8);
+}
+.food-card{
+    
+   
+    display: flex;
+    gap: 50px;
+    justify-content: center;
+    padding-top: 40px;
+   
+    
+    
+}
+.menu-section{
+    background-color: rgba(70, 55, 38, 0.979);
+    padding: 10px;
+      
+}
+
+.card{
+    padding: 20px;
+    width: 250px;
+    border-radius: 4px;
+    background-color: antiquewhite;
+    margin: 30px;
+}
+.title-row{
+display: flex;
+justify-content: space-between;
+align-items: center;
+padding-top: 10px;
+color: rgb(122, 23, 23);
+
+
+}
+.bottom-row{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+    align-items: center;
+    color: rgb(47, 150, 43);
+}
+.rating{
+    color: rgb(163, 107, 22);
+}
+.bottom-row::before{
+    content:"⭐⭐⭐" ;
+
+}
+.img{
+    width: calc(100% + 40px);
+    height: 200px;
+    object-fit: cover;
+   border-radius: 4px;
+  margin-left: -20px;
+  margin-top: -20px;
+ 
+}
